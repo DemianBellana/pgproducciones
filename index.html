@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="/icono-enano-blanco.png">
+  <link rel="preload" as="image" href="/_astro/contacto-enano.webp" fetchpriority="high">
+  <meta name="description"
+    content="Productora de eventos con artistas de talla baja. Organización y creatividad para que tu momento sea inolvidable.">
+  <meta name="robots" content="index, follow">
+  <meta name="generator" content="Astro v5.16.11">
+  <title>Enanos Producciones</title>
+  <link rel="stylesheet" href="/_astro/index.DLY0KIHD.css">
+  <style>
+    /* Custom styles for the animated logo scarf */
+    .logo-scarf-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .logo-img {
+      position: relative;
+      z-index: 10;
+    }
+
+    .scarf-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .scarf-back {
+      z-index: 5;
+      animation: scarf-float-back-anim 5s ease-in-out infinite;
+      transform-origin: 299px 88px;
+    }
+
+    .scarf-front {
+      z-index: 15;
+      animation: scarf-float-front-anim 5s ease-in-out infinite;
+      transform-origin: 299px 88px;
+    }
+
+    @keyframes scarf-float-front-anim {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg) scale(1);
+      }
+
+      50% {
+        transform: translateY(-2px) rotate(-1deg) scale(1.02);
+      }
+    }
+
+    @keyframes scarf-float-back-anim {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg) scale(1);
+      }
+
+      50% {
+        transform: translateY(-1px) rotate(-0.5deg) scale(0.98);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="fixed top-0 left-0 w-full h-17.5 bg-gray-900/90 backdrop-blur-md z-950 px-6">
+    <nav class="flex h-full items-center justify-between">
+      <div class="h-full p-3"> <img src="/_astro/icono-enano-blanco.CqM56WvE.png" alt="icono enanos" class="h-full">
+      </div> <button id="menu-open" class="md:hidden p-2"> <img src="/_astro/menu.wiY43P5S.svg" alt="Abrir menú"
+          class="w-8 h-8"> </button>
+      <div class="hidden md:flex gap-8"> <a href="#inicio" class="nav-link text-18 text-amber-50">Inicio</a> <a
+          href="#quienes-somos" class="nav-link text-18 text-amber-50">¿Quiénes somos?</a> <a href="#artistas"
+          class="nav-link text-18 text-amber-50">Personajes</a> <a href="#que-incluye"
+          class="nav-link text-18 text-amber-50">¿Qué incluye?</a> <a href="#galeria"
+          class="nav-link text-18 text-amber-50">Galería</a> <a href="#contacto"
+          class="nav-link text-18 text-amber-50">Contacto</a> </div>
+    </nav>
+    <div id="menu-overlay"
+      class="fixed inset-0 w-full bg-black/50 opacity-0 pointer-events-none transition-opacity duration-300 md:hidden">
+    </div>
+    <aside id="mobile-menu"
+      class="fixed top-0 right-0 h-screen w-[70%] max-w-75 bg-gray-900 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out z-999 md:hidden">
+      <div class="flex justify-end p-5"> <button id="menu-close"> <img src="/_astro/close.6CrBGp42.svg" alt="Cerrar"
+            class="w-8 h-8"> </button> </div>
+      <nav class="flex flex-col portrait:gap-8 landscape:gap-4 px-10 py-5"> <a href="#inicio"
+          class="nav-link text-xl text-amber-50">Inicio</a> <a href="#quienes-somos"
+          class="nav-link text-xl text-amber-50">¿Quiénes somos?</a> <a href="#artistas"
+          class="nav-link text-xl text-amber-50">Personajes</a> <a href="#que-incluye"
+          class="nav-link text-xl text-amber-50">¿Qué incluye?</a> <a href="#galeria"
+          class="nav-link text-xl text-amber-50">Galería</a> <a href="#contacto"
+          class="nav-link text-xl text-amber-50">Contacto</a> </nav>
+    </aside>
+  </header>
+  <script
+    type="module">const l = () => { const a = document.getElementById("menu-open"), i = document.getElementById("menu-close"), s = document.getElementById("mobile-menu"), n = document.getElementById("menu-overlay"), r = document.querySelectorAll(".nav-link"); function e() { s?.classList.toggle("translate-x-full"), n?.classList.toggle("opacity-0"), n?.classList.toggle("pointer-events-none") } const d = t => { t.preventDefault(); const o = t.currentTarget.getAttribute("href"); if (o && o.startsWith("#")) { const u = o.replace("#", ""), c = document.getElementById(u); c && (s?.classList.contains("translate-x-full") || e(), c.scrollIntoView({ behavior: "smooth", block: "start" })) } }; a?.addEventListener("click", e), i?.addEventListener("click", e), n?.addEventListener("click", e), r.forEach(t => { t.addEventListener("click", d) }) }; l(); document.addEventListener("astro:page-load", l);</script>
+  <main class="w-full min-h-screen flex flex-col justify-center items-center bg-gray-950">
+    <section id="inicio" class="relative w-full h-screen max-w-8xl max-h-300 min-w-87 md:mt-0 mt-10">
+      <div id="conteiner" class="landscape:grid portrait:flex portrait:flex-col portrait:gap-4
+            landscape:grid-cols-4 landscape:grid-rows-1 h-full justify-center items-center overflow-hidden">
+        <div class="landscape:col-span-2 landscape:row-start-1 
+                flex flex-col md:justify-center items-center
+                w-full
+                landscape:gap-6 gap-2
+                z-30">
+          <h1 id="conteiner-logo">
+            <div class="logo-scarf-container"> <!-- Back Scarf Layer (Celeste & Blanco) - Contains only second tail to go behind text --> <svg
+                class="scarf-svg scarf-back" viewBox="0 0 400 128" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="celeste-gradient-back" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#74acdf"></stop>
+                    <stop offset="50%" stop-color="#4d88c2"></stop>
+                    <stop offset="100%" stop-color="#2a5c91"></stop>
+                  </linearGradient>
+                  <filter id="scarf-wave-filter-back" x="-20%" y="-20%" width="140%" height="140%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.06" numOctaves="3" result="noise" seed="4">
+                      <animate attributeName="baseFrequency" values="0.015 0.06; 0.015 0.09; 0.015 0.06" dur="5s"
+                        repeatCount="indefinite"></animate>
+                    </feTurbulence>
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R"
+                      yChannelSelector="G"></feDisplacementMap>
+                  </filter>
+                </defs>
+                <g filter="url(#scarf-wave-filter-back)"> <!-- Scarf Second Tail (Celeste) in back to go behind "PRODUCCIONES" -->
+                  <path d="M 283,90 C 281,104 265,119 245,124 L 237,113 C 257,106 271,98 280,90 Z"
+                    fill="url(#celeste-gradient-back)"></path> <!-- Scarf Second Tail White stripe -->
+                  <path d="M 281.5,91 C 280,105 267.5,115 245.5,118" fill="none" stroke="#ffffff" stroke-width="4.5"
+                    opacity="0.95"></path> <!-- Gold tassels / flecos on second tail tip -->
+                  <path d="M 245,119 L 240,127 M 241,113.5 L 235,120 M 237,108 L 231,113" stroke="#ffd700"
+                    stroke-width="1.8" opacity="0.9"></path>
+                </g>
+              </svg> <!-- Logo Image --> <img src="/_astro/logo-enanos.qbnZ1Cxr.png"
+                alt="Enanos Producciones - Creadores de momentos únicos" class="w-60 md:w-full logo-img">
+              <!-- Front Scarf Layer (Celeste, Blanco & Sol de Mayo) --> <svg class="scarf-svg scarf-front"
+                viewBox="0 0 400 128" xmlns="http://www.w3.org/2000/svg"
+                style="filter: drop-shadow(0px 3px 6px rgba(0,0,0,0.65));">
+                <defs>
+                  <linearGradient id="celeste-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#95c5f0"></stop>
+                    <stop offset="50%" stop-color="#74acdf"></stop>
+                    <stop offset="100%" stop-color="#4d88c2"></stop>
+                  </linearGradient>
+                  <filter id="scarf-wave-filter" x="-20%" y="-20%" width="140%" height="140%">
+                    <feTurbulence type="fractalNoise" baseFrequency="0.015 0.06" numOctaves="3" result="noise" seed="3">
+                      <animate attributeName="baseFrequency" values="0.015 0.06; 0.015 0.09; 0.015 0.06" dur="5s"
+                        repeatCount="indefinite"></animate>
+                    </feTurbulence>
+                    <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R"
+                      yChannelSelector="G"></feDisplacementMap>
+                  </filter>
+                </defs>
+                <g filter="url(#scarf-wave-filter)"> <!-- Scarf Front Collar wrapping neck under chin -->
+                  <path d="M 276,82 Q 299,88 322,82 Q 299,98 276,82 Z" fill="url(#celeste-gradient)"></path>
+                  <!-- Scarf Front Collar White stripe -->
+                  <path d="M 276,85 Q 299,91 322,85" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.95">
+                  </path> <!-- Scarf Main Long Tail waving up from neck to the left gap -->
+                  <path
+                    d="M 280,85 C 245,74 215,82 175,78 C 135,74 100,81 35,76 L 30,87 C 100,92 135,85 170,89 C 210,93 240,85 280,91 Z"
+                    fill="url(#celeste-gradient)"></path> <!-- Scarf Main Long Tail White stripe -->
+                  <path d="M 280,85.5 C 242.5,79 217.5,86.5 172.5,83.5 C 132.5,79.5 100,84.5 32.5,81.5" fill="none"
+                    stroke="#ffffff" stroke-width="5" opacity="0.95"></path> <!-- Scarf Knot / Sun of May (Sol de Mayo) Detail - on neck (cy=88) -->
+                  <path d="M 282,79 L 282,97 M 273,88 L 291,88 M 275.6,81.6 L 288.4,94.4 M 275.6,94.4 L 288.4,81.6"
+                    stroke="#fdb813" stroke-width="1.8"></path>
+                  <circle cx="282" cy="88" r="5.5" fill="#fdb813" stroke="#d99b00" stroke-width="0.5"></circle>
+                  <circle cx="282" cy="88" r="2.2" fill="#e07a00"></circle> <!-- Gold tassels / flecos on main tail tip -->
+                  <path d="M 30,87 L 23,90 M 32.5,81.5 L 25,83.5 M 35,76 L 28,77" stroke="#ffd700" stroke-width="1.8"
+                    opacity="0.9"></path> </g> </svg> </div>
+          </h1>
+          <h2 class="text-white font-bold text-2xl text-center">
+            Creadores De Momentos Únicos
+          </h2>
+          <div class="md:w-1/2 w-full"> <a
+              href="https://wa.me/+5491135954395?text=Hola,%20vengo%20de%20enanosproducciones.com%20y%20me%20gustar%C3%ADa%20pedir%20presupuesto"
+              target="_blank" rel="noopener noreferrer" class="group
+        relative
+        w-full
+        flex justify-center gap-2
+        px-8 py-3
+        bg-[#070224] text-green-400 font-black uppercase tracking-widest
+        rounded-lg border-[3px] border-green-500 shadow-[0_0_15px_rgba(34,197,94,0.5),inset_0_0_15px_rgba(34,197,94,0.5)]
+        hover:shadow-[0_0_30px_rgba(34,197,94,0.8),inset_0_0_20px_rgba(34,197,94,0.6)]
+        hover:text-white transition-all duration-300 active:scale-95
+        animate-fade-in-up"> <img src="/_astro/icono-whatsapp.BDli8R20.png" alt="WhatsApp" class="h-6"> Contactanos
+            </a> </div>
+        </div>
+        <div class="mlandscape:col-span-3 landscape:row-start-1 object-cover landscape:w-170 portrait:w-full"> <img
+            src="/_astro/heroNuevo.CauneXhh.webp"
+            class="h-full w-full mask-radial-at-center mask-radial-from-50% mask-radial-to-90%"
+            alt="imagen de Enanos y transformista"> </div>
+      </div>
+    </section>
+    <section id="quienes-somos" class="w-full h-fit lg:h-screen max-w-8xl max-h-300 min-w-87">
+      <div class="w-full h-full">
+        <div id="container" class="bg-[#070224] flex justify-center items-center 
+            md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 
+            w-full h-full p-8 gap-4">
+          <div class="flex justify-center items-center w-full h-full lg:h-[70%] col-start-1 lg:col-span-2">
+            <div class="
+        relative md:col-span-2
+        flex items-center justify-center w-full h-full">
+              <div id="neon-background-wrapper" class="absolute inset-0 z-10 rounded-2xl">
+                <div id="luces-fondo-aura" class="absolute 
+                -inset-[5%] md:-inset-[5%] z-11 
+                bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)] 
+                animate-spin-slow 
+                blur-[30px] md:blur-[45px] 
+                opacity-60"></div>
+                <div id="borde-luces-linea" class="absolute inset-0 overflow-hidden rounded-2xl z-12">
+                  <div class="absolute -inset-full animate-spin-slow
+                    bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)]"></div>
+                </div>
+                <div class="absolute inset-0.75 md:inset-2 z-13 bg-[#070224] rounded-xl"></div>
+              </div>
+              <div class="relative z-20 w-full p-6 md:p-10 flex flex-col gap-6">
+                <h2 class="text-white font-bold text-2xl lg:text-4xl text-center drop-shadow-2xl">
+                  ¿Quiénes somos?
+                </h2>
+                <p class="text-white text-pretty text-center text-base md:text-xl leading-relaxed drop-shadow-2xl">
+                  Somos una empresa internacional de animación para eventos,
+                  nacida en 2013 en Buenos Aires, Argentina, con más de 12 años de
+                  experiencia. Llevamos nuestro estilo único de entretenimiento a
+                  países como Uruguay, Colombia y Panamá.
+                  <br> <br>
+                  Nuestro equipo está compuesto por artistas de talla baja de primer
+                  nivel, que con su talento y carisma transforman cada evento en una
+                  experiencia inolvidable. Nos especializamos en ofrecer una propuesta
+                  visual impactante con vestuarios y máscaras de alta calidad.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="hidden 
+            md:flex lg:justify-center lg:items-center py-10 
+            w-full h-full 
+            overflow-hidden 
+            md:col-start-2 lg:col-start-3 col-span-1"> <img src="/_astro/chucky-enano.eDKNT_R-.webp"
+              alt="Enanos Producciones" class="h-full
+            object-cover
+            opacity-85
+            mask-radial-at-center mask-radial-from-50% mask-radial-to-80%"> </div>
+        </div>
+      </div>
+    </section>
+    <section id="artistas" class="w-full min-h-screen 
+        bg-gray-950 
+        flex flex-col items-center justify-center p-8 overflow-hidden
+        max-w-8xl max-h-300 min-w-87">
+      <div class="text-center mb-6 max-w-2xl">
+        <h2 class="text-white text-3xl md:text-4xl font-bold mt-8 mb-2 tracking-wider">
+          Nuestros Personajes
+        </h2>
+        <p class="text-gray-300 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
+          Estos son algunos de nuestros <span class="text-white font-semibold">personajes de talla baja</span>
+          disponibles para transformar tu evento en una experiencia inolvidable.
+        </p>
+      </div>
+      <div class="relative w-full max-w-350 flex items-center px-2"> <button id="prev"
+          class="absolute left-0 md:-left-4 z-30 bg-blue-600/80 p-2 md:p-3 rounded-full text-white shadow-lg hover:bg-blue-700 transition-colors"
+          aria-label="Ver personaje anterior"> <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+          </svg> </button>
+        <div class="w-full overflow-hidden rounded-xl">
+          <div id="carousel-track" class="flex transition-transform duration-500 ease-in-out">
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/chucky.CtAdJxka_1fnV6R.webp" alt="Chucky" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="334" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Chucky </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/novia-chucky-artista.ClC9r7kG_ZOgzRM.webp" alt="Tiffany" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="284" height="447"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Tiffany </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/enano-contacto-1.uNPg0uBT_1CMCqX.webp" alt="Saw" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="848" height="1024"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Saw </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/maradocopa.WNnJ5Iq2_Z1glNq6.webp" alt="Maradona" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="356" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Maradona </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/milei-artista.VUzF6jyT_Z2acmEn.webp" alt="Milei" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="1200" height="1600"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Milei </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/biza.CNsAue8L_ZoKCbm.webp" alt="Bizarrap" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="266" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Bizarrap </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/ted.CXHyr-q3_Z1RuS2K.webp" alt="Ted" loading="lazy" decoding="async" fetchpriority="auto"
+                  width="272" height="473"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Ted </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/seguridad.DyV4goco_JE19y.webp" alt="Seguridad" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="373" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Seguridad </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/messi.Cr0Dj1B1_Z12NJCz.webp" alt="Messi" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="326" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Messi </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/Exorcista.CV2SW_qn_ZU507L.webp" alt="Exorcista" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="297" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Exorcista </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/Gatubela.DJduujOo_Z27foct.webp" alt="Gatubela" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="281" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Gatubela </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/terminator.DD-zSFiq_1GUdpK.webp" alt="Terminator" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="375" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Terminator </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/fort.BZ09U782_Z1ADQk8.webp" alt="Ricardo Fort" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="281" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Ricardo Fort </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/papa.Bmfmvx80_2vXILt.webp" alt="Papa Francisco" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="340" height="383"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Papa Francisco </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/cupido.DgraoBBD_ZgpfTS.webp" alt="Cupido" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="377" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Cupido </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/elpadrino.DN4F3mcF_1zDlPY.webp" alt="El Padrino" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="326" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> El Padrino </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/MarioKart.BGgeTtRH_Z20FNAD.webp" alt="Mario Bros" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="334" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Mario Bros </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/peniwise.DQlitj6l_Z1R1XVp.webp" alt="Pennywise" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="375" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Pennywise </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/yoda.GfawhgTV_ZixHLC.webp" alt="Yoda" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="311" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Yoda </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/guason.BLPuQ2Sb_Z2s26ya.webp" alt="Guason" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="375" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Guason </h2>
+                </div>
+              </div>
+            </div>
+            <div class="relative flex-[0_0_100%] md:flex-[0_0_20%] p-2 box-border">
+              <div class="overflow-hidden rounded-lg w-73 h-120 group cursor-pointer"> <img
+                  src="/_astro/trump.BrxD-2t8_Zb5Oib.webp" alt="Trump" loading="lazy" decoding="async"
+                  fetchpriority="auto" width="258" height="500"
+                  class="absolute md:static inset-0 w-full h-full object-cover transition-transform duration-700 md:group-hover:scale-110 md:group-hover:opacity-60">
+                <div
+                  class="absolute 
+                                        inset-0 bg-linear-to- from-black/90 via-transparent to-transparent 
+                                        flex items-end justify-center pb-6 
+                                        opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
+                  <h2 class="text-white text-lg font-bold"> Trump </h2>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div> <button id="next"
+          class="absolute right-0 md:-right-4 z-30 bg-blue-600/80 p-2 md:p-3 rounded-full text-white shadow-lg hover:bg-blue-700 transition-colors"
+          aria-label="Ver siguiente personaje"> <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+          </svg> </button>
+      </div>
+    </section>
+    <script
+      type="module">const o = document.querySelector("#carousel-track"), i = document.querySelector("#next"), l = document.querySelector("#prev"), r = document.querySelectorAll("#carousel-track > div"); let e = 0; function c() { return window.innerWidth >= 1024 ? 5 : 1 } function s() { if (o) { const t = c(), n = e * (100 / t); o.style.transform = `translateX(-${n}%)` } } i?.addEventListener("click", () => { const t = c(), n = r.length - t; e = e < n ? e + 1 : 0, s() }); l?.addEventListener("click", () => { const t = c(), n = r.length - t; e = e > 0 ? e - 1 : n, s() }); window.addEventListener("resize", () => { e = 0, s() });</script>
+    <section id="que-incluye" class="w-full h-fit lg:h-screen max-w-8xl max-h-300 min-w-87">
+      <div class="w-full h-full">
+        <div id="container" class="bg-[#070224] flex justify-center items-center 
+            md:grid md:grid-cols-2 lg:grid lg:grid-cols-3 
+            w-full h-full p-8 gap-4">
+          <div class="flex justify-center items-center w-full h-full lg:h-[70%] col-start-1 lg:col-span-2">
+            <div class="
+        relative md:col-span-2
+        flex items-center justify-center w-full h-full">
+              <div id="neon-background-wrapper" class="absolute inset-0 z-10 rounded-2xl">
+                <div id="luces-fondo-aura" class="absolute 
+                -inset-[5%] md:-inset-[5%] z-11 
+                bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)] 
+                animate-spin-slow 
+                blur-[30px] md:blur-[45px] 
+                opacity-60"></div>
+                <div id="borde-luces-linea" class="absolute inset-0 overflow-hidden rounded-2xl z-12">
+                  <div class="absolute -inset-full animate-spin-slow
+                    bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)]"></div>
+                </div>
+                <div class="absolute inset-0.75 md:inset-2 z-13 bg-[#070224] rounded-xl"></div>
+              </div>
+              <div class="relative
+            z-20
+            w-full
+            p-6 md:p-10
+            flex flex-col
+            justify-center items-center
+            gap-6 md:gap-10">
+                <h2 class="text-white font-bold text-2xl md:text-5xl text-pretty text-center drop-shadow-2xl">
+                  ¿Qué incluye nuestro show?
+                </h2>
+                <ul class="list-disc pl-5 space-y-4 text-gray-300 text-sm md:text-base">
+                  <li> <strong class="text-white">45 minutos de animación y baile en vivo.</strong><br>
+                    Un espectáculo dinámico que enciende la pista y conecta con todos
+                    los invitados.
+                  </li>
+                  <li> <strong class="text-white">Fotos con el público.</strong><br>
+                    Nos tomamos el tiempo para crear recuerdos únicos junto a los
+                    asistentes.
+                  </li>
+                  <li> <strong class="text-white">Vestuarios de alto impacto y máscaras realistas.</strong><br>
+                    Diseños exclusivos que elevan la experiencia visual del show.
+                  </li>
+                  <li> <strong class="text-white">Efecto de humo frío CO2 (opcional).</strong><br>
+                    Potencia el momento con un efecto escénico sorprendente.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="hidden 
+            md:flex lg:justify-center lg:items-center py-10 
+            w-full h-full 
+            overflow-hidden 
+            md:col-start-2 lg:col-start-3 col-span-1"> <img src="/_astro/enano-incluye.BozJ9MYm.webp"
+              alt="Enanos Producciones" class="h-full
+            object-cover
+            opacity-85
+            mask-radial-at-center mask-radial-from-50% mask-radial-to-80%"> </div>
+        </div>
+      </div>
+    </section>
+    <section id="galeria" class="relative min-h-screen w-full bg-gray-950 overflow-hidden">
+      <div class="hidden md:grid h-screen w-full max-w-8xl mx-auto grid-cols-3 grid-rows-3 p-8 overflow-hidden">
+        <div class="col-start-1 row-start-1 col-span-2 row-span-2 flex justify-center items-center w-full h-full">
+          <div class="
+        relative md:col-span-2
+        flex items-center justify-center w-full h-full">
+            <div id="neon-background-wrapper" class="absolute inset-0 z-10 rounded-2xl">
+              <div id="luces-fondo-aura" class="absolute 
+                -inset-[5%] md:-inset-[5%] z-11 
+                bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)] 
+                animate-spin-slow 
+                blur-[30px] md:blur-[45px] 
+                opacity-60"></div>
+              <div id="borde-luces-linea" class="absolute inset-0 overflow-hidden rounded-2xl z-12">
+                <div class="absolute -inset-full animate-spin-slow
+                    bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)]"></div>
+              </div>
+              <div class="absolute inset-0.75 md:inset-2 z-13 bg-[#070224] rounded-xl"></div>
+            </div>
+            <div class="flex flex-col items-center gap-4 z-20 py-8">
+              <h2 class="text-white font-bold text-5xl">Galería</h2>
+              <p class="text-gray-300 text-pretty text-center text-base p-6">
+                En esta sección, te invitamos a ver algunas de nuestras fotos,
+                donde la creatividad y el profesionalismo se unen. En Enanos Producciones,
+                nos especializamos en la organización de eventos de enanos,
+                ofreciendo un enfoque único que garantiza la diversion y el éxito de cada presentación.
+                Nuestra galería refleja el compromiso y el carisma de nuestro staff de talla baja,
+                quienes aportan un valor diferencial en programas de televisión,
+                activaciones de marca, eventos corporativos, casamientos, cumpleaños,
+                despedidas, discotecas,etc.
+              </p>
+              <div class="w-full px-8"> <a href="https://instagram.com/enanosproducciones" target="_blank"
+                  rel="noopener noreferrer" class="group
+        relative
+        w-full
+        flex justify-center gap-2
+        px-8 py-3
+        bg-[#070224] text-pink-500 font-black uppercase tracking-widest
+        rounded-lg border-[3px] border-pink-600 shadow-[0_0_15px_rgba(219,39,119,0.5),inset_0_0_15px_rgba(219,39,119,0.5)]
+        hover:shadow-[0_0_30px_rgba(219,39,119,0.8),inset_0_0_20px_rgba(219,39,119,0.6)]
+        hover:text-white transition-all duration-300 active:scale-95
+        animate-fade-in-up"> <img src="/_astro/icons-instagram.CHXzNwHN.png" alt="WhatsApp" class="h-6"> INSTAGRAM </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-1 row-span-3 relative pl-8 overflow-hidden carousel-container border-r border-zinc-900">
+          <div class="carousel-vertical flex flex-col gap-4">
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/milei-enano.C7cQDYgX.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/milei-enano.C7cQDYgX.webp" class="w-full h-auto block object-fill" alt="Milei Enano">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/video-fort.CFKS3ZQl.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/video-fort.CFKS3ZQl.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-casamiento.CGKkB4NS.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-casamiento.CGKkB4NS.webp" class="w-full h-auto block object-fill"
+                alt="Enanos en fiesta de casamiento"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/fiesta-video.DqFcnZXD.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/fiesta-video.DqFcnZXD.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item" data-url="/_astro/ka.plNIJ74S.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/ka.plNIJ74S.webp"
+                class="w-full h-auto block object-fill" alt="Enano con Ka"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enano-guason.5WaYlWIL.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enano-guason.5WaYlWIL.webp" class="w-full h-auto block object-fill" alt="Guason Enano">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta.DuJ_IwyQ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta.DuJ_IwyQ.webp" class="w-full h-auto block object-fill"
+                alt="Fiesta con enanos"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/grupal-enanos.BbQ5vmOQ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/grupal-enanos.BbQ5vmOQ.webp" class="w-full h-auto block object-fill"
+                alt="Enanos en evento"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/escocbargrande.CN38oBNo.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/escocbargrande.CN38oBNo.webp" class="w-full h-auto block object-fill"
+                alt="Enano con Escobar"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Tedysugente.BO8Lhv-2.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Tedysugente.BO8Lhv-2.webp" class="w-full h-auto block object-fill" alt="Enano con Ted">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/chuckylanovia.0HIn01BZ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/chuckylanovia.0HIn01BZ.webp" class="w-full h-auto block object-fill"
+                alt="Enano con la novia de Chucky"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Perroprimo.BppasiLq.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Perroprimo.BppasiLq.webp" class="w-full h-auto block object-fill" alt="Enano con perro">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Leoferro.KWc_mb1e.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Leoferro.KWc_mb1e.webp" class="w-full h-auto block object-fill" alt="Enano con Leo Ferro">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/MurgaMaradona.lrz7M4Tl.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/MurgaMaradona.lrz7M4Tl.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/maradoarriba.Dlxxhtxe.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/maradoarriba.Dlxxhtxe.webp" class="w-full h-auto block object-fill"
+                alt="Enano con Maradona"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Brunenger.9k2Pt8Vl.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Brunenger.9k2Pt8Vl.webp" class="w-full h-auto block object-fill" alt="Enano con Bruno">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item" data-url="/_astro/boda.CEjgvUAV.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/boda.CEjgvUAV.webp"
+                class="w-full h-auto block object-fill" alt="Enano en boda"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/fortBailando.CaKUhYQi.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/fortBailando.CaKUhYQi.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/milei-enano.C7cQDYgX.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/milei-enano.C7cQDYgX.webp" class="w-full h-auto block object-fill" alt="Milei Enano">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/video-fort.CFKS3ZQl.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/video-fort.CFKS3ZQl.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-casamiento.CGKkB4NS.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-casamiento.CGKkB4NS.webp" class="w-full h-auto block object-fill"
+                alt="Enanos en fiesta de casamiento"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/fiesta-video.DqFcnZXD.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/fiesta-video.DqFcnZXD.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item" data-url="/_astro/ka.plNIJ74S.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/ka.plNIJ74S.webp"
+                class="w-full h-auto block object-fill" alt="Enano con Ka"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enano-guason.5WaYlWIL.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enano-guason.5WaYlWIL.webp" class="w-full h-auto block object-fill" alt="Guason Enano">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta.DuJ_IwyQ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta.DuJ_IwyQ.webp" class="w-full h-auto block object-fill"
+                alt="Fiesta con enanos"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/grupal-enanos.BbQ5vmOQ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/grupal-enanos.BbQ5vmOQ.webp" class="w-full h-auto block object-fill"
+                alt="Enanos en evento"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/escocbargrande.CN38oBNo.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/escocbargrande.CN38oBNo.webp" class="w-full h-auto block object-fill"
+                alt="Enano con Escobar"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Tedysugente.BO8Lhv-2.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Tedysugente.BO8Lhv-2.webp" class="w-full h-auto block object-fill" alt="Enano con Ted">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/chuckylanovia.0HIn01BZ.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/chuckylanovia.0HIn01BZ.webp" class="w-full h-auto block object-fill"
+                alt="Enano con la novia de Chucky"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Perroprimo.BppasiLq.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Perroprimo.BppasiLq.webp" class="w-full h-auto block object-fill" alt="Enano con perro">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Leoferro.KWc_mb1e.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Leoferro.KWc_mb1e.webp" class="w-full h-auto block object-fill" alt="Enano con Leo Ferro">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/MurgaMaradona.lrz7M4Tl.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/MurgaMaradona.lrz7M4Tl.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/maradoarriba.Dlxxhtxe.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/maradoarriba.Dlxxhtxe.webp" class="w-full h-auto block object-fill"
+                alt="Enano con Maradona"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/Brunenger.9k2Pt8Vl.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/Brunenger.9k2Pt8Vl.webp" class="w-full h-auto block object-fill" alt="Enano con Bruno">
+            </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item" data-url="/_astro/boda.CEjgvUAV.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/boda.CEjgvUAV.webp"
+                class="w-full h-auto block object-fill" alt="Enano en boda"> </div>
+            <div class="relative w-full h-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/fortBailando.CaKUhYQi.mp4" data-type="video" data-group="desktop"> <video
+                src="/_astro/fortBailando.CaKUhYQi.mp4" loop muted playsinline preload="metadata"
+                class="w-full h-auto block object-fill"></video>
+              <div class="btn-play absolute inset-0 m-auto w-23 h-23 bg-pink-400 rounded-full">
+                <div
+                  class="absolute inset-0 m-auto w-22 h-22 bg-gray-950 rounded-full flex justify-center items-center">
+                  <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-span-2 row-start-3 overflow-hidden carousel-container border-t pt-8 border-zinc-900">
+          <div class="carousel-horizontal h-full flex gap-4">
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta1.Dw7pnPfr.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta1.Dw7pnPfr.webp" class="h-full w-auto block object-contain"
+                alt="Enanos en fiesta"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/enanos-grupal.B59-zavC.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/enanos-grupal.B59-zavC.webp"
+                class="h-full w-auto block object-contain" alt="Enanos con Tinelli"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiestatym.BFzNnpPo.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiestatym.BFzNnpPo.webp" class="h-full w-auto block object-contain"
+                alt="Enanos con La T y la M"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/enanos-hero.CpPEnzvr.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/enanos-hero.CpPEnzvr.webp"
+                class="h-full w-auto block object-contain" alt="Enano SAW"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta2.D4oMPzPl.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta2.D4oMPzPl.webp" class="h-full w-auto block object-contain"
+                alt="Enanos en evento"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/MileyTrump.DkUyLdlX.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/MileyTrump.DkUyLdlX.webp"
+                class="h-full w-auto block object-contain" alt="Enano Milei con Trump"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/maradoychucky.BpLvIKsl.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/maradoychucky.BpLvIKsl.webp"
+                class="h-full w-auto block object-contain" alt="Enano con Maradona y Chucky"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/finalfie.Doyam9ab.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/finalfie.Doyam9ab.webp"
+                class="h-full w-auto block object-contain" alt="Foto final con enanos"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/perrito.ema1WFir.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/perrito.ema1WFir.webp"
+                class="h-full w-auto block object-contain" alt="Enano con perrito"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta1.Dw7pnPfr.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta1.Dw7pnPfr.webp" class="h-full w-auto block object-contain"
+                alt="Enanos en fiesta"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/enanos-grupal.B59-zavC.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/enanos-grupal.B59-zavC.webp"
+                class="h-full w-auto block object-contain" alt="Enanos con Tinelli"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiestatym.BFzNnpPo.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiestatym.BFzNnpPo.webp" class="h-full w-auto block object-contain"
+                alt="Enanos con La T y la M"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/enanos-hero.CpPEnzvr.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/enanos-hero.CpPEnzvr.webp"
+                class="h-full w-auto block object-contain" alt="Enano SAW"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item"
+              data-url="/_astro/enanos-fiesta2.D4oMPzPl.webp" data-type="image" data-group="desktop"> <img
+                src="/_astro/enanos-fiesta2.D4oMPzPl.webp" class="h-full w-auto block object-contain"
+                alt="Enanos en evento"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/MileyTrump.DkUyLdlX.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/MileyTrump.DkUyLdlX.webp"
+                class="h-full w-auto block object-contain" alt="Enano Milei con Trump"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/maradoychucky.BpLvIKsl.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/maradoychucky.BpLvIKsl.webp"
+                class="h-full w-auto block object-contain" alt="Enano con Maradona y Chucky"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/finalfie.Doyam9ab.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/finalfie.Doyam9ab.webp"
+                class="h-full w-auto block object-contain" alt="Foto final con enanos"> </div>
+            <div class="h-full w-auto shrink-0 cursor-pointer media-item" data-url="/_astro/perrito.ema1WFir.webp"
+              data-type="image" data-group="desktop"> <img src="/_astro/perrito.ema1WFir.webp"
+                class="h-full w-auto block object-contain" alt="Enano con perrito"> </div>
+          </div>
+        </div>
+      </div>
+      <div class="md:hidden flex flex-col items-center p-4 pt-20">
+        <div class="w-full max-w-sm">
+          <div class="
+        relative md:col-span-2
+        flex items-center justify-center w-full h-full">
+            <div id="neon-background-wrapper" class="absolute inset-0 z-10 rounded-2xl">
+              <div id="luces-fondo-aura" class="absolute 
+                -inset-[5%] md:-inset-[5%] z-11 
+                bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)] 
+                animate-spin-slow 
+                blur-[30px] md:blur-[45px] 
+                opacity-60"></div>
+              <div id="borde-luces-linea" class="absolute inset-0 overflow-hidden rounded-2xl z-12">
+                <div class="absolute -inset-full animate-spin-slow
+                    bg-[conic-gradient(from_var(--angle),#0000ff,#ff0000,#0000ff)]"></div>
+              </div>
+              <div class="absolute inset-0.75 md:inset-2 z-13 bg-[#070224] rounded-xl"></div>
+            </div>
+            <div class="w-full h-full p-4 flex flex-col items-center z-50">
+              <div class="text-center mb-6 pt-4">
+                <h1 class="text-white font-bold text-5xl">Galería</h1>
+                <p class="text-white p-6">
+                  En esta sección, te invitamos a ver algunas de nuestras fotos, donde la creatividad y el
+                  profesionalismo se unen. En Enenos Producciones, nos especializamos en la organización de eventos de
+                  enanos, ofreciendo un enfoque único que garantiza la diversion y el éxito de cada presentación.
+                  Nuestra galería refleja el compromiso y el carisma de nuestro staff de talla baja, quienes aportan un
+                  valor diferencial en programas de televisión, activaciones de marca, eventos corporativos,
+                  casamientos, cumpleaños, despedidas, discotecas,etc.
+                </p>
+              </div>
+              <div class="grid w-full gap-2 pb-6 overflow-y-auto max-h-[40vh] px-2"
+                style="grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));">
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/milei-enano.C7cQDYgX.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/milei-enano.C7cQDYgX.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/video-fort.CFKS3ZQl.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/video-fort.CFKS3ZQl.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-casamiento.CGKkB4NS.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-casamiento.CGKkB4NS.webp" class="w-full h-full object-cover" alt="Galería">
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/HUMOFRIOPRO.CCWhRj2B.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/fiesta-video.DqFcnZXD.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/fiesta-video.DqFcnZXD.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/ka.plNIJ74S.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/ka.plNIJ74S.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enano-guason.5WaYlWIL.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enano-guason.5WaYlWIL.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-fiesta.DuJ_IwyQ.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-fiesta.DuJ_IwyQ.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/grupal-enanos.BbQ5vmOQ.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/grupal-enanos.BbQ5vmOQ.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/LimboChuckyylanovia.Cykh71B9.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/escocbargrande.CN38oBNo.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/escocbargrande.CN38oBNo.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/Tedysugente.BO8Lhv-2.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/Tedysugente.BO8Lhv-2.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/chuckylanovia.0HIn01BZ.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/chuckylanovia.0HIn01BZ.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/Perroprimo.BppasiLq.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/Perroprimo.BppasiLq.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/Leoferro.KWc_mb1e.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/Leoferro.KWc_mb1e.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/MurgaMaradona.lrz7M4Tl.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/MurgaMaradona.lrz7M4Tl.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/maradoarriba.Dlxxhtxe.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/maradoarriba.Dlxxhtxe.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/Brunenger.9k2Pt8Vl.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/Brunenger.9k2Pt8Vl.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/boda.CEjgvUAV.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/boda.CEjgvUAV.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/fortBailando.CaKUhYQi.mp4" data-type="video" data-group="mobile"> <video
+                    src="/_astro/fortBailando.CaKUhYQi.mp4" loop muted playsinline preload="metadata"
+                    class="w-full h-full object-cover"></video>
+                  <div class="btn-play absolute inset-0 m-auto w-13 h-13 bg-pink-400 rounded-full">
+                    <div
+                      class="absolute inset-0 m-auto w-12 h-12 bg-gray-950 rounded-full flex justify-center items-center">
+                      <img src="/_astro/play_arrow.WRUMyUAN.svg"> </div>
+                  </div>
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-fiesta1.Dw7pnPfr.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-fiesta1.Dw7pnPfr.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-grupal.B59-zavC.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-grupal.B59-zavC.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-fiestatym.BFzNnpPo.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-fiestatym.BFzNnpPo.webp" class="w-full h-full object-cover" alt="Galería">
+                </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-hero.CpPEnzvr.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-hero.CpPEnzvr.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/enanos-fiesta2.D4oMPzPl.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/enanos-fiesta2.D4oMPzPl.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/MileyTrump.DkUyLdlX.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/MileyTrump.DkUyLdlX.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/maradoychucky.BpLvIKsl.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/maradoychucky.BpLvIKsl.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/finalfie.Doyam9ab.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/finalfie.Doyam9ab.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+                <div
+                  class="aspect-square relative cursor-pointer media-item overflow-hidden rounded-lg border border-white/5 bg-zinc-900"
+                  data-url="/_astro/perrito.ema1WFir.webp" data-type="image" data-group="mobile"> <img
+                    src="/_astro/perrito.ema1WFir.webp" class="w-full h-full object-cover" alt="Galería"> </div>
+              </div> <a href="https://instagram.com/enanosproducciones" target="_blank" rel="noopener noreferrer" class="group
+        relative
+        w-full
+        flex justify-center gap-2
+        px-8 py-3
+        bg-[#070224] text-pink-500 font-black uppercase tracking-widest
+        rounded-lg border-[3px] border-pink-600 shadow-[0_0_15px_rgba(219,39,119,0.5),inset_0_0_15px_rgba(219,39,119,0.5)]
+        hover:shadow-[0_0_30px_rgba(219,39,119,0.8),inset_0_0_20px_rgba(219,39,119,0.6)]
+        hover:text-white transition-all duration-300 active:scale-95
+        animate-fade-in-up"> <img src="/_astro/icons-instagram.CHXzNwHN.png" alt="WhatsApp" class="h-6"> INSTAGRAM </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div id="modal-global"
+      class="fixed inset-0 z-1000 hidden bg-black/95 backdrop-blur-md flex-col items-center justify-center p-4"> <button
+        id="close-modal" class="absolute top-6 right-6 text-white text-6xl z-1100">&times;</button>
+      <div class="flex items-center justify-between w-full h-full max-w-6xl"> <button id="prev-btn"
+          class="text-white text-7xl p-4">&lsaquo;</button>
+        <div id="modal-content" class="flex-1 flex justify-center items-center max-h-[85vh]"></div> <button
+          id="next-btn" class="text-white text-7xl p-4">&rsaquo;</button>
+      </div>
+    </div>
+    <script
+      type="module">const s = () => { const o = document.getElementById("modal-global"), c = document.getElementById("modal-content"), d = document.querySelectorAll(".media-item"), a = Array.from(new Set(Array.from(d).map(e => e.getAttribute("data-url")))).map(e => { const n = Array.from(d).find(t => t.getAttribute("data-url") === e); return { url: e, type: n?.getAttribute("data-type") } }); let l = 0; document.querySelectorAll("video").forEach(e => { const n = e.parentElement, t = n?.querySelector(".btn-play"); n?.addEventListener("mouseenter", () => { e.play(), t && (t.style.display = "none") }), n?.addEventListener("mouseleave", () => { e.pause(), e.currentTime = 0, t && (t.style.display = "block") }) }); const r = () => { const e = a[l]; c.innerHTML = e.type === "video" ? `<video src="${e.url}" controls autoplay class="max-h-[80vh] max-w-full"></video>` : `<img src="${e.url}" class="max-h-[80vh] max-w-full object-contain" />` }; d.forEach(e => { e.addEventListener("click", () => { const n = e.getAttribute("data-url"); l = a.findIndex(t => t.url === n), o.classList.remove("hidden"), o.classList.add("flex"), r() }) }), document.getElementById("next-btn").onclick = () => { l = (l + 1) % a.length, r() }, document.getElementById("prev-btn").onclick = () => { l = (l - 1 + a.length) % a.length, r() }, document.getElementById("close-modal").onclick = () => { o.classList.add("hidden"), c.innerHTML = "" } }; s(); document.addEventListener("astro:page-load", s);</script>
+    <section id="contacto"
+      class="relative w-full flex justify-center items-center min-h-screen max-w-8xl min-w-87 max-h-300 bg-[#070224] overflow-hidden">
+      <div class="absolute
+                top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2
+                w-[85vw] max-w-6xl
+                h-[85%] portrait:h-[50%]
+                md:w-1/2
+                landscape:md:h-[55%]
+                p-8
+                bg-zinc-700
+                opacity-60
+                rounded-xl shadow-2xl
+                shrink-0 flex flex-col justify-center
+                z-20"></div>
+      <div class="absolute
+                top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2
+                w-[85vw] max-w-6xl
+                md:w-1/2
+                p-8
+                rounded-xl shadow-2xl
+                shrink-0 flex flex-col justify-center
+                z-30">
+        <h2 class="text-3xl font-bold text-white mb-6 text-center">
+          Contacto
+        </h2>
+        <p class="text-gray-300 text-center mb-10">
+          Contáctanos Instantáneamente Por Estas Plataformas:
+        </p>
+        <div class="flex flex-col space-y-4"> <a href="https://wa.me/+5491135954395" target="_blank"
+            rel="noopener noreferrer" class="group
+        relative
+        w-full
+        flex justify-center gap-2
+        px-8 py-3
+        bg-[#070224] text-green-400 font-black uppercase tracking-widest
+        rounded-lg border-[3px] border-green-500 shadow-[0_0_15px_rgba(34,197,94,0.5),inset_0_0_15px_rgba(34,197,94,0.5)]
+        hover:shadow-[0_0_30px_rgba(34,197,94,0.8),inset_0_0_20px_rgba(34,197,94,0.6)]
+        hover:text-white transition-all duration-300 active:scale-95
+        animate-fade-in-up"> <img src="/_astro/icono-whatsapp.BDli8R20.png" alt="WhatsApp" class="h-6"> Contactanos
+          </a> <a href="https://instagram.com/enanosproducciones" target="_blank" rel="noopener noreferrer" class="group
+        relative
+        w-full
+        flex justify-center gap-2
+        px-8 py-3
+        bg-[#070224] text-pink-500 font-black uppercase tracking-widest
+        rounded-lg border-[3px] border-pink-600 shadow-[0_0_15px_rgba(219,39,119,0.5),inset_0_0_15px_rgba(219,39,119,0.5)]
+        hover:shadow-[0_0_30px_rgba(219,39,119,0.8),inset_0_0_20px_rgba(219,39,119,0.6)]
+        hover:text-white transition-all duration-300 active:scale-95
+        animate-fade-in-up"> <img src="/_astro/icons-instagram.CHXzNwHN.png" alt="WhatsApp" class="h-6"> INSTAGRAM </a>
+        </div>
+      </div>
+      <div id="imagenesContacto" class="w-full h-screen 
+            object-center grid 
+            landscape:grid-cols-2 landscape:grid-rows-1  portrait:grid-rows-2 portrait:grid-cols-1
+            items-center justify-center
+             z-10">
+        <div class="h-full flex justify-center items-center"> <img src="/_astro/maradona-contacto.F1Bewi1q.webp" class="h-full
+                    landscape:col-start-1
+                    portrait:row-start-1
+                    -rotate-12
+                    mask-radial-at-center 
+                    mask-radial-from-50% 
+                    mask-radial-to-80%" alt="Maradona Enano"> </div>
+        <div class="h-full flex justify-center items-center"> <img src="/_astro/chucky-contacto.B-XjVKMi.webp" class="h-full
+                        landscape:col-start-2
+                        portrait:row-start-2
+                        rotate-20
+                        mask-radial-at-center 
+                        mask-radial-from-50% 
+                        mask-radial-to-80%" alt="Chucky Enano"> </div>
+      </div>
+    </section>
+  </main>
+  <footer class="flex flex-col md:flex-row gap-6 py-8 justify-center items-center 
+        w-full min-h-17.5 
+        text-pretty text-center
+        bg-gray-900/90 backdrop-blur-md 
+        z-950 px-6
+        text-white"> <span>
+      © 2026 Todos los derechos reservados
+      <a href="https://www.instagram.com/pgproducciones/" target="_blank">PG Producciones</a> </span> <span>
+      Desarrollado por
+      <a href="https://codenofrontier.com/" target="_blank">
+        CoDeNoFrontier
+      </a> </span> </footer>
+</body>
+
+</html>

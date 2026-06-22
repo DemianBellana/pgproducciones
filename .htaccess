@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    
+    # Tu lógica aquí
+    RewriteRule ^index\.html$ - [L]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.html [L]
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  # Caché para Videos (MP4)
+  ExpiresByType video/mp4 "access plus 1 year"
+  # Caché para Imágenes (WebP, JPG, PNG)
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  # Caché para fuentes y scripts
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
